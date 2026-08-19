@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "strategy-robustness-kit"
+version = "0.1.0"
+description = "Statistical robustness testing for trading strategy backtests: Deflated Sharpe Ratio, walk-forward validation, Monte Carlo drawdown, purged k-fold CV."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Sergio Gomez" }]
+keywords = [
+    "quantitative-finance",
+    "backtesting",
+    "sharpe-ratio",
+    "walk-forward-validation",
+    "monte-carlo",
+    "cross-validation",
+    "overfitting",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial :: Investment",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4", "pytest-cov>=4.1", "ruff>=0.4"]
+
+[project.urls]
+Repository = "https://github.com/sergiogoqui-cpu/strategy-robustness-kit"
+
+[tool.setuptools.packages.find]
+include = ["strategy_robustness_kit*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
