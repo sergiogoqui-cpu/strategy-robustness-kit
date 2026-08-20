@@ -1,0 +1,26 @@
+name: Bug report
+description: Something behaves incorrectly or crashes unexpectedly
+labels: ["bug"]
+body:
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal repro
+      description: The smallest code snippet that shows the problem.
+      render: python
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. actual
+      description: What you expected to happen, and what actually happened (include the full traceback if there's an exception).
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Package version / commit
+      placeholder: "0.1.0, or a commit SHA if installed from git"
+    validations:
+      required: false

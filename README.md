@@ -85,6 +85,17 @@ for fold in purged_kfold_splits(n_samples=len(data), n_splits=5, purge_window=20
     ...
 ```
 
+## Roadmap
+
+Open to contributions on any of these — see [CONTRIBUTING.md](CONTRIBUTING.md).
+Check [issues labeled `good first issue`](https://github.com/sergiogoqui-cpu/strategy-robustness-kit/labels/good%20first%20issue)
+for scoped starting points.
+
+- [ ] Sortino ratio and other downside-deviation-adjusted metrics
+- [ ] `python -m strategy_robustness_kit` CLI for one-off calculations without writing a script
+- [ ] Full combinatorial CPCV (evaluate all group combinations, not just single-pass purged k-fold)
+- [ ] Minimum Track Record Length (how many more observations until DSR crosses a target confidence)
+
 ## What this is not
 
 It's not a backtesting engine, a strategy library, or a signal generator — those are project-specific and stay out of a shared toolkit on purpose. This only covers the statistics layer: given results you already computed, are they trustworthy?

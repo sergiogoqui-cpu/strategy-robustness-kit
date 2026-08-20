@@ -1,0 +1,26 @@
+name: Feature request
+description: Propose a new statistical method or an improvement to an existing one
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: motivation
+    attributes:
+      label: What problem does this solve?
+      description: What backtest-evaluation question can't you currently answer with this library?
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: Reference (if applicable)
+      description: A paper, book chapter, or existing implementation this is based on — see CONTRIBUTING.md on why citations matter here.
+    validations:
+      required: false
+  - type: textarea
+    id: api
+    attributes:
+      label: Proposed API (optional)
+      description: A rough function signature or usage sketch, if you have one in mind.
+      render: python
+    validations:
+      required: false
